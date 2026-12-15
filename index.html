@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Profil Himpunan Mahasiswa Sistem Informasi (HIMASI) Universitas Pamulang Kampus Serang."
+    />
+    <title>HIMASI - Himpunan Mahasiswa Sistem Informasi</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="#beranda"
+          ><img
+            src="assets/logo.svg"
+            alt="Logo HIMASI"
+            width="40"
+            height="40"
+          /><span>HIMASI Unpam Serang</span></a
+        >
+        <button
+          id="menuToggle"
+          class="menu-btn"
+          aria-label="Buka menu"
+          aria-controls="menuNav"
+        >
+          Menu
+        </button>
+        <nav id="menuNav" aria-label="Navigasi utama">
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#pengurus">Pengurus</a></li>
+            <li><a href="#kegiatan">Kegiatan</a></li>
+            <li><a href="#daftar">Bergabung</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="admin-panel">
+          <div>
+            <strong>Admin</strong>
+            <span id="statusAdmin" class="muted">Belum masuk</span>
+          </div>
+          <form id="formAdmin" class="form-admin" novalidate>
+            <label class="sr-only" for="adminUsername">Nama pengguna admin</label>
+            <input id="adminUsername" type="text" autocomplete="username" placeholder="Admin" />
+            <label class="sr-only" for="adminPassword">Kata sandi admin</label>
+            <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Kata sandi" />
+            <button id="btnAdmin" class="btn" type="submit">Masuk</button>
+            <button id="btnLogoutAdmin" class="btn btn-ghost" type="button" hidden>Keluar</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <h1>
+              Tempat mahasiswa Sistem Informasi belajar, berkarya, dan
+              berorganisasi.
+            </h1>
+            <p>
+              Himpunan Mahasiswa Sistem Informasi (HIMASI) Universitas Pamulang
+              Kampus Serang mewadahi minat dan bakat mahasiswa lewat seminar,
+              pelatihan, dan kegiatan sosial.
+            </p>
+            <p class="hero-actions">
+              <a class="btn" href="#daftar">Daftar jadi anggota</a>
+              <a class="btn btn-ghost" href="#kegiatan">Lihat kegiatan</a>
+            </p>
+            <p class="stat">
+              <strong id="totalAnggota">0</strong> pendaftar tersimpan di
+              browser ini
+            </p>
+          </div>
+          <img
+            src="assets/logo.svg"
+            alt="Lambang HIMASI berupa huruf M di dalam lingkaran kuning"
+            class="hero-img"
+            width="320"
+            height="320"
+          />
+        </div>
+      </section>
+
+      <section id="profil" class="wrap section">
+        <h2>Profil Organisasi</h2>
+        <div class="two-col">
+          <article>
+            <h3>Tentang HIMASI</h3>
+            <p>
+              HIMASI berdiri sebagai organisasi kemahasiswaan tingkat program
+              studi. Kami menjadi jembatan antara mahasiswa, dosen, dan dunia
+              industri teknologi informasi.
+            </p>
+            <h3>Visi</h3>
+            <p>
+              Menjadi organisasi mahasiswa yang unggul, kolaboratif, dan
+              berdampak bagi masyarakat.
+            </p>
+          </article>
+          <article>
+            <h3>Misi</h3>
+            <ul>
+              <li>Meningkatkan kompetensi akademik dan teknis anggota.</li>
+              <li>Menyelenggarakan kegiatan yang mempererat kebersamaan.</li>
+              <li>Mengabdi kepada masyarakat melalui literasi digital.</li>
+              <li>Membangun jejaring dengan alumni dan praktisi.</li>
+            </ul>
+            <h3>Program Kerja</h3>
+            <ul id="programKerja">
+              <li>Seminar dan workshop teknologi</li>
+              <li>Bakti sosial dan literasi digital</li>
+              <li>Pelatihan kepemimpinan</li>
+              <li>Olahraga dan seni antar prodi</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="pengurus" class="band">
+        <div class="wrap section">
+          <h2>Struktur Kepengurusan</h2>
+          <p>
+            <label for="filterDivisi">Tampilkan divisi:</label>
+            <select id="filterDivisi">
+              <option value="semua">Semua divisi</option>
+              <option value="Inti">Pengurus Inti</option>
+              <option value="Akademik">Akademik</option>
+              <option value="Humas">Humas</option>
+              <option value="Acara">Acara</option>
+            </select>
+            <span id="jumlahPengurus" class="muted" aria-live="polite"></span>
+          </p>
+          <div id="daftarPengurus" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="kegiatan" class="wrap section">
+        <h2>Kegiatan Organisasi</h2>
+        <p>
+          Data kegiatan diambil dari file JSON memakai AJAX tanpa memuat ulang
+          halaman.
+        </p>
+        <p class="toolbar">
+          <button id="btnMuat" class="btn" type="button">Muat kegiatan</button>
+          <label for="cari" class="sr-only">Cari kegiatan</label>
+          <input
+            id="cari"
+            type="search"
+            placeholder="Cari judul atau kategori kegiatan"
+          />
+        </p>
+        <p id="statusAjax" class="status" role="status" aria-live="polite">
+          Kegiatan belum dimuat.
+        </p>
+        <div id="daftarKegiatan" class="grid"></div>
+      </section>
+
+      <section id="daftar" class="band">
+        <div class="wrap section">
+          <h2>Formulir Bergabung</h2>
+          <div id="notif" class="notif" role="alert" hidden></div>
+          <form id="formAnggota" novalidate>
+            <div class="field">
+              <label for="nama"
+                >Nama lengkap
+                <span class="req" title="wajib diisi">*</span></label
+              >
+              <input id="nama" name="nama" type="text" autocomplete="name" />
+              <small class="error" id="err-nama"></small>
+            </div>
+            <div class="field">
+              <label for="email"
+                >Email <span class="req" title="wajib diisi">*</span></label
+              >
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nama@email.com"
+              />
+              <small class="error" id="err-email"></small>
+            </div>
+            <div class="field">
+              <label for="telepon"
+                >Nomor telepon
+                <span class="req" title="wajib diisi">*</span></label
+              >
+              <input
+                id="telepon"
+                name="telepon"
+                type="tel"
+                placeholder="08123456789"
+                autocomplete="tel"
+              />
+              <small class="hint"
+                >Awali dengan 08 atau +62, total 10 sampai 13 digit.</small
+              >
+              <small class="error" id="err-telepon"></small>
+            </div>
+            <div class="field">
+              <label for="divisi"
+                >Divisi yang diminati
+                <span class="req" title="wajib diisi">*</span></label
+              >
+              <select id="divisi" name="divisi">
+                <option value="">Pilih divisi</option>
+                <option>Akademik</option>
+                <option>Humas</option>
+                <option>Acara</option>
+              </select>
+              <small class="error" id="err-divisi"></small>
+            </div>
+            <div class="field full">
+              <label for="alasan">Alasan bergabung</label>
+              <textarea
+                id="alasan"
+                name="alasan"
+                rows="3"
+                maxlength="200"
+              ></textarea>
+              <small class="hint"
+                ><span id="sisaKarakter">200</span> karakter tersisa</small
+              >
+            </div>
+            <p class="full">
+              <button class="btn" type="submit">Kirim pendaftaran</button>
+              <button class="btn btn-ghost" type="reset" id="btnReset">
+                Kosongkan
+              </button>
+            </p>
+          </form>
+
+          <h3>Daftar Pendaftar</h3>
+          <div class="table-wrap">
+            <table>
+              <caption class="sr-only">
+                Daftar pendaftar anggota
+              </caption>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama</th>
+                  <th>Email</th>
+                  <th>Telepon</th>
+                  <th>Divisi</th>
+                  <th>Status</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="tabelAnggota"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak" class="site-footer">
+      <div class="wrap foot-grid">
+        <div>
+          <h2>Kontak</h2>
+          <address>
+            Sekretariat HIMASI, Universitas Pamulang Kampus Serang<br />
+            Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten<br />
+            Email: himasi@example.com
+          </address>
+        </div>
+        <p>
+          &copy; 2026 HIMASI Universitas Pamulang Kampus Serang. Dibuat untuk
+          UAS Pemrograman Web 1.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-app.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

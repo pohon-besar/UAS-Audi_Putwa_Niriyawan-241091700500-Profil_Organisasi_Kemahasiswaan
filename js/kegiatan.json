@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "judul": "Seminar Karier Sistem Informasi",
+    "kategori": "Seminar",
+    "tanggal": "2026-10-12",
+    "lokasi": "Aula Kampus Serang",
+    "deskripsi": "Diskusi bersama alumni dan praktisi tentang peluang kerja lulusan Sistem Informasi."
+  },
+  {
+    "id": 2,
+    "judul": "Workshop Dasar Pemrograman Web",
+    "kategori": "Workshop",
+    "tanggal": "2026-09-20",
+    "lokasi": "Lab Komputer SB.607",
+    "deskripsi": "Pelatihan HTML, CSS, dan JavaScript untuk mahasiswa semester awal."
+  },
+  {
+    "id": 3,
+    "judul": "Bakti Sosial Warga Kalodran",
+    "kategori": "Sosial",
+    "tanggal": "2026-11-02",
+    "lokasi": "Kalodran, Walantaka",
+    "deskripsi": "Pembagian sembako dan penyuluhan literasi digital untuk warga sekitar kampus."
+  },
+  {
+    "id": 4,
+    "judul": "Turnamen Futsal Antar Prodi",
+    "kategori": "Olahraga",
+    "tanggal": "2026-11-15",
+    "lokasi": "Lapangan Futsal Serang",
+    "deskripsi": "Kompetisi persahabatan untuk mempererat hubungan antar program studi."
+  },
+  {
+    "id": 5,
+    "judul": "Latihan Dasar Kepemimpinan",
+    "kategori": "Pelatihan",
+    "tanggal": "2026-12-05",
+    "lokasi": "Ruang SB.609",
+    "deskripsi": "Pembekalan kepemimpinan dan manajemen organisasi bagi pengurus dan anggota baru."
+  },
+  {
+    "id": 6,
+    "judul": "Kelas Desain UI/UX",
+    "kategori": "Workshop",
+    "tanggal": "2027-01-10",
+    "lokasi": "Lab Komputer SB.607",
+    "deskripsi": "Praktik membuat wireframe, prototipe, dan desain antarmuka aplikasi yang mudah digunakan."
+  },
+  {
+    "id": 7,
+    "judul": "Kegiatan Literasi Digital Desa",
+    "kategori": "Sosial",
+    "tanggal": "2027-01-24",
+    "lokasi": "Balai Desa Kuranji",
+    "deskripsi": "Pelatihan keamanan digital, penggunaan layanan daring, dan pengenalan teknologi untuk warga desa."
+  },
+  {
+    "id": 8,
+    "judul": "Talkshow Industri Teknologi",
+    "kategori": "Seminar",
+    "tanggal": "2027-02-08",
+    "lokasi": "Aula Kampus Serang",
+    "deskripsi": "Pembahasan tren teknologi, kesiapan karier, dan pengalaman kerja langsung bersama profesional industri."
+  }
+]
