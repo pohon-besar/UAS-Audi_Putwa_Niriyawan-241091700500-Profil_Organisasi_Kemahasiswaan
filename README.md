@@ -1,8 +1,9 @@
 # Website Profil Organisasi Kemahasiswaan (HIMASI)
 
 ## Identitas
-- **Nama:** [ISI NAMA LENGKAP]
-- **NIM:** [ISI NIM]
+- **Nama:** Audi Putwa Niriyawan
+- **NIM:** 241091700050
+- **KELAS:** 05SISE001
 - **Nomor absensi:** 3
 - **Tema proyek:** Website Profil Organisasi Kemahasiswaan
 - **Mata kuliah:** Pemrograman Web 1 (UAS Semester Ganjil 2026/2027, Paket G)
