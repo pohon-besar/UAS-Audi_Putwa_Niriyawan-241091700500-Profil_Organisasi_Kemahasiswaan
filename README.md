@@ -126,5 +126,5 @@ AJAX tidak berjalan dengan benar jika `index.html` dibuka langsung melalui `file
 2. Jalankan `python -m http.server 8000` di folder proyek, lalu buka `http://localhost:8000`.
 
 ## Tautan
-- Website: [ISI LINK GITHUB PAGES]
+- Website: https://pohon-besar.github.io/UAS-Audi_Putwa_Niriyawan-241091700500-Profil_Organisasi_Kemahasiswaan/
 - Video tutorial: [ISI LINK VIDEO]
