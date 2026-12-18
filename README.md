@@ -127,4 +127,4 @@ AJAX tidak berjalan dengan benar jika `index.html` dibuka langsung melalui `file
 
 ## Tautan
 - Website: https://pohon-besar.github.io/UAS-Audi_Putwa_Niriyawan-241091700500-Profil_Organisasi_Kemahasiswaan/
-- Video tutorial: [ISI LINK VIDEO]
+- Video tutorial: https://youtu.be/x5bUZ3CKxS8
